@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Final Task</title>
+  <style>
+    body {
+      background-color: #f0f4f8;
+      color: #1e293b;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      line-height: 1.8;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1e3a8a;
+      font-size: 28px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 15px;
+      margin: 20px auto;
+      max-width: 700px;
+      border-radius: 10px;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .btn-card {
+      text-align: center;
+    }
+
+    button {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      padding: 10px 22px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.25s ease;
+    }
+
+    button:hover {
+      background-color: #172554;
+    }
+
+    .green {
+      background-color: #15803d;
+    }
+
+    .green:hover {
+      background-color: #166534;
+    }
+
+    body.dark-blue-bg h1 {
+      color: #e2e8f0;
+    }
+
+    body.dark-blue-bg .card {
+      background-color: #24344d;
+      border-color: #3b5275;
+      color: #f1f5f9;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>اهلا بكم في صفحتي الشخصية</h1>
+
+  <div class="card text-center">
+    <p>التاسك الاخير لمادة تطبيقات الانترنت</p>
+  </div>
+
+  <div class="card btn-card">
+    <button onclick="welcome()">اضغط هنا للترحيب</button>
+    <p id="msg"></p>
+  </div>
+
+  <div class="card btn-card">
+    <button class="green" onclick="changeColor()">غير لون الخلفية</button>
+  </div>
+
+  <script>
+    function welcome() {
+      document.getElementById("msg").innerHTML = "أهلاً بك! شكراً لزيارتك صفحتي مع تحياتي احمد فهمي";
+    }
+
+    function changeColor() {
+      // أزرق غامق هادئ ومريح للعين
+      document.body.style.backgroundColor = "#1b263b";
+      document.body.classList.add("dark-blue-bg");
+    }
+  </script>
+
+</body>
+</html>
